@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — How's That Work?!</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --text: #16202c;
+    --text-secondary: #4b5a6b;
+    --accent: #147d9c;
+    --accent-warm: #c8811f;
+    --border: #dde3e8;
+    --code-bg: #eef1f4;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d1420;
+      --surface: #121b28;
+      --text: #e8ecf0;
+      --text-secondary: #9aa8b5;
+      --accent: #5cc8e0;
+      --accent-warm: #f2c369;
+      --border: #263244;
+      --code-bg: #182233;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #0d1420;
+    --surface: #121b28;
+    --text: #e8ecf0;
+    --text-secondary: #9aa8b5;
+    --accent: #5cc8e0;
+    --accent-warm: #f2c369;
+    --border: #263244;
+    --code-bg: #182233;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    margin: 0;
+    padding: 4rem 1.5rem 6rem;
+  }
+
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  h1 {
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 0.5rem;
+  }
+
+  .subtitle {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    margin: 0 0 3rem;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    font-family: "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-variant-numeric: tabular-nums;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 0.9rem 0;
+    margin-bottom: 3rem;
+  }
+
+  .meta strong {
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  section {
+    margin-bottom: 2.5rem;
+  }
+
+  section h2 {
+    font-size: 1.15rem;
+    letter-spacing: -0.005em;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    margin: 0 0 0.9rem;
+  }
+
+  section h2 .num {
+    font-family: "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  p {
+    color: var(--text);
+    margin: 0 0 0.9rem;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  strong { color: var(--text); }
+
+  code {
+    font-family: "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.1em 0.4em;
+  }
+
+  a { color: var(--accent); }
+
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem 1.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .contact-card .label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .contact-card a {
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .contact-card a:hover { text-decoration: underline; }
+
+  footer {
+    max-width: 42rem;
+    margin: 3rem auto 0;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <span class="eyebrow">How's That Work?! — Content Scheduler</span>
+  <h1>Terms of Service</h1>
+  <p class="subtitle">The scope and rules governing this app's use of the TikTok API.</p>
+
+  <div class="meta">
+    <span>Effective <strong>August 17, 2026</strong></span>
+    <span>Applies to <strong>@howsthatwork2</strong> on TikTok</span>
+    <span>Owner-operated, single account</span>
+  </div>
+
+  <section>
+    <h2><span class="num">01</span> Purpose</h2>
+    <p>The <strong>How's That Work Content Scheduler</strong> is a private automation tool built and operated by the creator of the "How's That Work?!" educational video channel. It schedules and publishes that channel's own video content to TikTok via the Content Posting API.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span> Single-account use</h2>
+    <p>This app connects to and posts on behalf of exactly one TikTok account, <code>@howsthatwork2</code>, owned and operated by the app's creator. It is not offered as a product or service to the general public, and no other account may be connected to it.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span> Content</h2>
+    <p>All content posted through this app is original work, or properly licensed material, produced by the channel owner specifically for "How's That Work?!" — short-form mechanical, environmental, and science explainer videos.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span> Acceptable use</h2>
+    <p>The app will not be used to post spam, misleading content, or anything that violates TikTok's Community Guidelines or Terms of Service. Any video queued for posting is reviewed by the channel owner before it goes live.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span> Changes</h2>
+    <p>These terms may be updated as the app's use case evolves. The version posted at this URL is always the one currently in effect.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span> Contact</h2>
+    <div class="contact-card">
+      <span class="label">Questions about these terms</span>
+      <a href="mailto:jed.mangubat@me.com">jed.mangubat@me.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>How's That Work?! · Content Scheduler for TikTok</footer>
+
+</body>
+</html>
